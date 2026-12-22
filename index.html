@@ -1,58 +1,81 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/home.css">
     <title>Главная страница</title>
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logo_header">
-                <img src="@/media/images/logo.svg" alt="">
-            </div>
-            <div class="header_choose">
-                <b><a href="">Каталог</a></b>
-                <b><a href="">О нас</a></b>
-                <b><a href="">Мои бронирования</a></b>
-            </div>
-            <div class="accaunt">
-                <button>Регистрация</button>
-            </div>
-        </nav>
+    <header class="header">
+        <div class="container">
+            <img src="media/images/logo-light.svg" alt="">
+            <nav class="header_nav">
+                <a href="catalog.html">Каталог</a>
+                <a href="#about">О нас</a>
+                <a href="my-bookings.html">Мои бронирования</a>
+            </nav>
+            <button class="button button_second button_sm"><a href="registration.html">Регистрация</a></button>
+        </div>
     </header>
-    <style>
-        header
-        {
-            display: flex;
-            justify-content: space-between;
-            gap: 30px;
-        }
-        .header_choose
-        {
-            display: flex;
-            gap: 60px;
-            font-size: 30px;
-            color: #F3F4F6;
-        }
-        .header_choose a
-        {
-            text-decoration: none;
-            color: #F3F4F6;
-        }
-        .accaunt
-        {
-
-        }
-        .accaunt button
-        {
-            border: 1px solid #FFEC17;
-            background: none;
-            color: #F3F4F6;
-            border-radius: 20px;
-            width: 200px;
-            height: 50px;
-        }
-    </style>
+    <div class="hero_block">
+        <div class="container hero_content">
+            <h1>Ночное небо крупным планом</h1>
+            <p class="hero_subtitles">Бронирование астрономических площадок в лучших тёмных точках России</p>
+            <button class="button button_primary button_lg"><a href="catalog.html">Выбрать площадку</a></button>
+        </div>
+    </div>
+    <div class="popular_bookings">
+        <h2>Популярные бронирования</h2>
+        <div class="container bookings_content">
+            <div class="card">
+                <img class="card_image" src="media/images/horizon-1.jpg" alt="">
+                <div class="card_body">
+                    <h3>Тур по карелии</h3>
+                    <p class="card_region">Республика Карелия</p>
+                    <div class="card_footer">
+                        <p>3 700 ₽ / ночь</p>
+                        <a href="site.html" class="button button_second button_sm">Выбрать</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img class="card_image" src="media/images/horizon-1.jpg" alt="">
+                <div class="card_body">
+                    <h3>Тур по карелии</h3>
+                    <p class="card_region">Республика Карелия</p>
+                    <div class="card_footer">
+                        <p>3 700 ₽ / ночь</p>
+                        <a href="site.html" class="button button_second button_sm">Выбрать</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img class="card_image" src="media/images/horizon-1.jpg" alt="">
+                <div class="card_body">
+                    <h3>Тур по карелии</h3>
+                    <p class="card_region">Республика Карелия</p>
+                    <div class="card_footer">
+                        <p>3 700 ₽ / ночь</p>
+                        <a href="site.html" class="button button_second button_sm">Выбрать</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
+<footer class="footer">
+    <div class="container footer_content">
+        <img src="media/images/logo-light.svg" alt="">
+        <nav class="header_nav">
+            <a href="catalog.html">Каталог</a>
+            <a href="my-bookings.html">Мои бронирования</a>
+            <a href="login.html">Регистрация</a>
+        </nav>
+    </div>
+</footer>
 </html>

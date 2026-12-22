@@ -33,3 +33,95 @@ h1, h2, h3
     margin: 0 auto;
     padding: 0 20px;
 }
+.header
+{
+    padding: 20px 0;
+}
+.header .container
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.header_logo
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+.header_logo img
+{
+    height: 32px;
+    width: auto;
+}
+.header_nav
+{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+.header_nav a:hover
+{
+    color: var(--accent)
+}
+.hero_block
+{
+    min-height: 560px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 80px 0 60px;
+    background-size: cover;
+    background-position: center;
+    background-image: linear-gradient(to bottom, var(--bg-main) 0%, rgba(7,9,15,0.2) 40%, var(--bg-main) 95%), url("../media/images/taiga.jpg");
+}
+.hero_content
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+.hero_content h1
+{
+    font-size: 48px;
+}
+.hero_subtitles
+{
+    max-width: 520px;
+    color: var(--text-muted);
+}
+.popular_bookings
+{
+    padding: 60px 0px;
+}
+.popular_bookings h2
+{
+    text-align: center;
+    margin-bottom: 32px;
+}
+.bookings_content
+{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+.footer
+{
+    padding: 32px 0;
+    border-top: 1px solid var(--border-subtle);
+    color: var(--text-muted);
+}
+
+.footer_content
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
