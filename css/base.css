@@ -1,0 +1,35 @@
+@font-face
+{
+    font-family: "Literata";
+    src: url("../media/fonts/Literata.woff2") format("woff2");
+    font-weight: 200 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face
+{
+    font-family: "Manrope";
+    src: url("../media/fonts/Manrope.woff2") format("woff2");
+    font-weight: 200 800;
+    font-style: normal;
+    font-display: swap;
+}
+body
+{
+    background: var(--bg-main);
+    color: var(--text-main);
+    font-family: var(--font-body);
+    line-height: 1.6;
+}
+h1, h2, h3
+{
+    font-family: var(--font-heading);
+}
+.container
+{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}

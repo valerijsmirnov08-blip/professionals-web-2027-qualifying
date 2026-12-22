@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная страница</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo_header">
+                <img src="@/media/images/logo.svg" alt="">
+            </div>
+            <div class="header_choose">
+                <b><a href="">Каталог</a></b>
+                <b><a href="">О нас</a></b>
+                <b><a href="">Мои бронирования</a></b>
+            </div>
+            <div class="accaunt">
+                <button>Регистрация</button>
+            </div>
+        </nav>
+    </header>
+    <style>
+        header
+        {
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+        }
+        .header_choose
+        {
+            display: flex;
+            gap: 60px;
+            font-size: 30px;
+            color: #F3F4F6;
+        }
+        .header_choose a
+        {
+            text-decoration: none;
+            color: #F3F4F6;
+        }
+        .accaunt
+        {
+
+        }
+        .accaunt button
+        {
+            border: 1px solid #FFEC17;
+            background: none;
+            color: #F3F4F6;
+            border-radius: 20px;
+            width: 200px;
+            height: 50px;
+        }
+    </style>
+</body>
+</html>

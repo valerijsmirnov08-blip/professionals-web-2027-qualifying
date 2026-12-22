@@ -1,0 +1,21 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img
+{
+    
+    max-width: 100%;
+    display: block;
+}
+ul, li
+{
+    list-style: none;
+}
+a
+{
+    text-decoration: none;
+    color: inherit;
+}

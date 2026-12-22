@@ -1,0 +1,18 @@
+:root
+{
+    --bg-main: #07090F;
+    --bg-card: #0E131F;
+    --border-subtle: rgba(255, 255, 255, 0.08);
+    --text-main: #F3F4F6;
+    --text-muted: #94A3B8;
+    --accent: #FFE75C;
+    --accent-hover: #FFE75C;
+    --error: #F87171;
+
+    --font-heading: "Literata", Georgia, serif;
+    --font-body: "Manrope", Arial, sans-serif;
+
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-pill: 999px;
+}
