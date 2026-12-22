@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/booking.css">
+    <title>Бронирование площадки</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="index.html"><img src="media/images/logo-light.svg" alt=""></a>
+            <nav class="header_nav">
+                <a href="catalog.html">Каталог</a>
+                <a href="#about">О нас</a>
+                <a href="my-bookings.html">Мои бронирования</a>
+            </nav>
+            <a href="registration.html" class="button button_second button_sm">Регистрация</a>
+        </div>
+    </header>
+    <div class="container">
+        <form class="booking_form">
+            <h1>Бронирование площадки</h1>
+           <label>Дата заезда
+                <input type="date" id="check-in" class="input">
+            </label>
+            <label>Дата выезда
+                <input type="date" id="check-out" class="input">
+            </label>
+            <input type="number" class="input" placeholder="Укажите количество гостей">
+            <label class="checkbox_label">
+                <input type="checkbox" name="guide"> Гид-астроном
+            </label>
+            <label class="checkbox_label">
+                <input type="checkbox" name="transfer"> Трансфер
+            </label>
+            <textarea class="textarea"placeholder="Укажите комментарий к заказу"></textarea>
+            <p>Итого</p>
+            <button class="button button_primary button_lg">Забронировать</button>
+        </form>
+    </div>
+<footer class="footer">
+    <div class="container footer_content">
+        <img src="media/images/logo-light.svg" alt="">
+        <nav class="header_nav">
+            <a href="catalog.html">Каталог</a>
+            <a href="my-bookings.html">Мои бронирования</a>
+            <a href="registration.html">Регистрация</a>
+        </nav>
+    </div>
+</footer>
+
+</body>
+</html>
