@@ -1,0 +1,18 @@
+.catalog
+{
+    padding: 40px 0 60px;
+}
+.filters
+{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 16px;
+    margin: 24px 0 32px;
+}
+
+.catalog_grid
+{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
