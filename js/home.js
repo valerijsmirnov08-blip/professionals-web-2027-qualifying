@@ -5,7 +5,6 @@ async function init()
     const container = document.querySelector('.bookings_content');
     const popularSites = data.sites.filter(site => site.popular);
     container.innerHTML = popularSites.map(createCard).join('');
-    console.log(data);
 }
 init()
 function createCard(site)

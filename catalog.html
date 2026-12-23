@@ -27,39 +27,17 @@
             <h1>Каталог площадок</h1>
             <p>Выберите площадку под ваш вкус</p>
             <div class="filters">
-                <input class="input" type="search" placeholder="Поиск по названию или региону">
-                <select class="select" name="" id="">
+                <input class="input" id="search" type="search" placeholder="Поиск по названию или региону">
+                <select class="select" name="" id="region">
                     <option value="">Все регионы</option>
                 </select>
-                <select class="select" name="" id="">
-                    <option value="">По умолчанию</option>
-                    <option value="">Сначала дешевле</option>
-                    <option value="">Сначала дороже</option>
+                <select class="select" name="" id="sort">
+                    <option value="default">По умолчанию</option>
+                    <option value="cheaper">Сначала дешевле</option>
+                    <option value="expensive">Сначала дороже</option>
                 </select>
             </div>
             <div class="catalog_grid">
-                <div class="card">
-                    <img class="card_image" src="media/images/horizon-1.jpg" alt="">
-                    <div class="card_body">
-                        <h3>Тур по карелии</h3>
-                        <p class="card_region">Республика Карелия</p>
-                        <div class="card_footer">
-                            <p>3 700 ₽ / ночь</p>
-                            <a href="site.html" class="button button_second button_sm">Выбрать</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="card">
-                    <img class="card_image" src="media/images/horizon-1.jpg" alt="">
-                    <div class="card_body">
-                        <h3>Тур по карелии</h3>
-                        <p class="card_region">Республика Карелия</p>
-                        <div class="card_footer">
-                            <p>3 700 ₽ / ночь</p>
-                            <a href="site.html" class="button button_second button_sm">Выбрать</a>
-                        </div>
-                    </div>
-                </div>
             </div>
         </div>
     </div>
@@ -73,5 +51,6 @@
         </nav>
     </div>
 </footer>
+<script type="module" src="js/catalog.js"></script>
 </body>
 </html>
