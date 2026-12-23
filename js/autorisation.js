@@ -1,8 +1,21 @@
+export function readStorage(key, fallback)
+{
+    try
+    {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+    }
+    catch
+    {
+        return fallback;
+    }
+}
+
 export async function loadAllUsers()
 {
     const response = await fetch('data/users.json');
     const demoUsers = response.ok ? await response.json() : [];
-    const localUsers = JSON.parse(localStorage.getItem('users') || '[]');
+    const localUsers = readStorage('users', []);
     return [...demoUsers, ...localUsers];
 }
 
@@ -10,22 +23,53 @@ export function saveSession(user)
 {
     const session =
     {
-        id: user.id,
+        token: crypto.randomUUID(),
+        userId: user.id,
         name: user.name,
-        email: user.email
+        email: user.email,
+        phone: user.phone || ''
     };
 
-    localStorage.setItem('session', JSON.stringify(session));
+    localStorage.setItem('token', JSON.stringify(session));
 }
 
 export function getSession()
 {
-    const raw = localStorage.getItem('session');
-    return raw ? JSON.parse(raw) : null;
+    const session = readStorage('token', null);
+    if (!session || !session.token || !session.userId)
+    {
+        return null;
+    }
+
+    return session;
+}
+
+export function requireAuth()
+{
+    const session = getSession();
+    if (!session)
+    {
+        window.location.href = '403.html';
+        return null;
+    }
+
+    return session;
+}
+
+export function getUserDrafts()
+{
+    const session = getSession();
+    if (!session)
+    {
+        return [];
+    }
+
+    const drafts = readStorage('drafts', []);
+    return drafts.filter(item => item.userId === session.userId);
 }
 
 export function logout()
 {
-    localStorage.removeItem('session');
+    localStorage.removeItem('token');
     window.location.href = 'index.html';
 }

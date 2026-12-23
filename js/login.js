@@ -5,6 +5,12 @@ const emailInput = document.querySelector('#email');
 const passwordInput = document.querySelector('#password');
 const errorEl = document.querySelector('#auth-error');
 
+const params = new URLSearchParams(window.location.search);
+if (params.get('registered') === '1')
+{
+    errorEl.textContent = 'Регистрация прошла успешно. Войдите в аккаунт.';
+}
+
 form.addEventListener('submit', async (event) =>
 {
     event.preventDefault();
@@ -15,7 +21,7 @@ form.addEventListener('submit', async (event) =>
 
     if (!email || !password)
     {
-        errorEl.textContent = 'Введите email и пароль';
+        errorEl.textContent = 'Введите e-mail и пароль';
         return;
     }
 
@@ -24,10 +30,12 @@ form.addEventListener('submit', async (event) =>
 
     if (!user)
     {
-        errorEl.textContent = 'Неверный email или пароль';
+        errorEl.textContent = 'Неверный e-mail или пароль';
         return;
     }
 
     saveSession(user);
-    window.location.href = 'index.html';
+
+    const returnUrl = params.get('return');
+    window.location.href = returnUrl || 'index.html';
 });

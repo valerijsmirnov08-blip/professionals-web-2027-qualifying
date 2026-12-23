@@ -25,13 +25,25 @@
     <div class="container">
         <div class="autorisation_page">
             <h1>Регистрация</h1>
-            <form action="" class="autorisation_form">
-                <input type="text" class="input" id="name" placeholder="Введите ваше имя">
-                <input type="email" class="input" id="email" placeholder="Введите ваш email">
-                <input type="password" class="input" id="password" placeholder="Введите пароль">
-                <input type="password" class="input" id="password-confirm" placeholder="Введите пароль ещё раз">
-                <p id="auth-error"></p>
-                <button type="submit" class="button button_primary button_lg">Создать аккаунт</button>
+            <form class="autorisation_form" novalidate>
+                <input type="text" class="input" id="name" placeholder="Введите ваше имя" aria-describedby="name-error">
+                <p class="field_error" id="name-error"></p>
+
+                <input type="email" class="input" id="email" placeholder="Введите ваш email" aria-describedby="email-error">
+                <p class="field_error" id="email-error"></p>
+
+                <input type="tel" class="input" id="phone" placeholder="+7 900 000-00-00" aria-describedby="phone-error">
+                <p class="field_error" id="phone-error"></p>
+
+                <input type="password" class="input" id="password" placeholder="Введите пароль" aria-describedby="password-error">
+                <p class="field_error" id="password-error"></p>
+
+                <label class="checkbox_label">
+                    <input type="checkbox" id="agree" aria-describedby="agree-error"> Согласен с правилами площадки
+                </label>
+                <p class="field_error" id="agree-error"></p>
+
+                <button type="submit" class="button button_primary button_lg">Зарегистрироваться</button>
                 <a href="login.html" class="autorisation_link">Уже есть аккаунт? Войти</a>
             </form>
         </div>  

@@ -1,4 +1,5 @@
 import {loadSites} from './data.js';
+import { renderCalendar } from './calendar.js';
 const params = new URLSearchParams(window.location.search);
 const siteId = Number(params.get('id'));
 
@@ -73,6 +74,11 @@ async function init()
     galleryEl.innerHTML = site.gallery.map(src => `
         <img class="site_image" src="${src}" alt="${site.title}">
     `).join('');
+    const calendarEl = document.createElement('section');
+    calendarEl.className = 'site_calendar';
+    calendarEl.innerHTML = '<h2>Календарь доступности и фаз Луны</h2><div id="calendar-root"></div>';
+    bookedEl.after(calendarEl);
+    renderCalendar(calendarEl.querySelector('#calendar-root'), site);
 }
 
 init();

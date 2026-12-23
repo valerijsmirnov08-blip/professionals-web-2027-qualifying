@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/components.css">
-    <link rel="stylesheet" href="css/my-bookings.css">
+    <link rel="stylesheet" href="css/my-bookings.css?v=2">
     <title>Мои бронирования</title>
 </head>
 <body>
@@ -23,16 +23,51 @@
         </div>
     </header>
     <div class="container">
-        <div class="bookings_page">
-            <h1>Мои бронирования</h1>
-            <div class="bookings_list">
-                
-            </div>
-            </div>
-            <div class="booking_empty">
-                <h2>У вас пока нет бронирований</h2>
+<div class="bookings_page">
+        <h1>Мои бронирования</h1>
+
+        <div class="bookings_filters" role="tablist" aria-label="Фильтр по статусу">
+            <button type="button" class="button button_primary button_sm" data-status="all">Все</button>
+            <button type="button" class="button button_second button_sm" data-status="Ожидает подтверждения">Ожидает подтверждения</button>
+            <button type="button" class="button button_second button_sm" data-status="Подтверждена">Подтверждена</button>
+            <button type="button" class="button button_second button_sm" data-status="Отменена">Отменена</button>
+            <button type="button" class="button button_second button_sm" data-status="Завершена">Завершена</button>
+        </div>
+
+        <div class="bookings_list"></div>
+
+        <div class="booking_empty">
+            <h2>У вас пока нет бронирований</h2>
+        </div>
+    </div>
+
+    <dialog id="details-dialog" class="booking_dialog">
+        <div class="dialog_content">
+            <h2 id="details-title">Детали брони</h2>
+            <div id="details-body"></div>
+            <div class="dialog_actions">
+                <button type="button" class="button button_primary button_sm" id="pay-btn">Оплатить</button>
+                <button type="button" class="button button_second button_sm" id="open-cancel-btn">Отменить</button>
+                <button type="button" class="button button_second button_sm" id="close-details-btn">Закрыть</button>
             </div>
         </div>
+    </dialog>
+
+    <dialog id="cancel-dialog" class="booking_dialog">
+        <form method="dialog" id="cancel-form" class="dialog_content">
+            <h2>Отмена брони</h2>
+            <p id="cancel-info"></p>
+            <label for="cancel-reason">Причина отмены (минимум 5 символов)</label>
+            <textarea id="cancel-reason" class="textarea" rows="3" placeholder="Укажите причину отмены"></textarea>
+            <p class="field_error" id="cancel-error"></p>
+            <div class="dialog_actions">
+                <button type="submit" class="button button_primary button_sm">Подтвердить отмену</button>
+                <button type="button" class="button button_second button_sm" id="close-cancel-btn">Назад</button>
+            </div>
+        </form>
+    </dialog>
+
+    <div id="toast" class="toast" aria-live="polite" hidden></div>
     </div>
     <footer class="footer">
     <div class="container footer_content">
