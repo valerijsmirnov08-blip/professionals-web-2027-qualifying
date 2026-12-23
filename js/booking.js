@@ -138,5 +138,6 @@ async function init()
 
         window.location.href = 'my-bookings.html';
     });
+    
 }
 init();
