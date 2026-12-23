@@ -31,16 +31,16 @@
             <label>Дата выезда
                 <input type="date" id="check-out" class="input">
             </label>
-            <input type="number" class="input" placeholder="Укажите количество гостей">
+            <input type="number" class="input" id="guests" min="1" value="1" placeholder="Укажите количество гостей">
             <label class="checkbox_label">
                 <input type="checkbox" name="guide"> Гид-астроном
             </label>
             <label class="checkbox_label">
                 <input type="checkbox" name="transfer"> Трансфер
             </label>
-            <textarea class="textarea"placeholder="Укажите комментарий к заказу"></textarea>
-            <p>Итого</p>
-            <button class="button button_primary button_lg">Забронировать</button>
+            <textarea class="textarea" id="comment" placeholder="Укажите комментарий к заказу"></textarea>
+            <p id="total-price">Итого</p>
+            <button type="submit" class="button button_primary button_lg">Забронировать</button>
         </form>
     </div>
 <footer class="footer">
@@ -53,6 +53,6 @@
         </nav>
     </div>
 </footer>
-
+<script type="module" src="js/booking.js"></script>
 </body>
 </html>
