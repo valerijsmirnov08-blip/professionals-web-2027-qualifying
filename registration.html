@@ -13,7 +13,7 @@
 <body>
     <header class="header">
         <div class="container">
-            <a href="index.html"><img src="media/images/logo-light.svg" alt=""></a>
+            <a href="index.html"><img src="media/images/logo-light.svg"></a>
             <nav class="header_nav">
                 <a href="catalog.html">Каталог</a>
                 <a href="#about">О нас</a>
@@ -26,14 +26,15 @@
         <div class="autorisation_page">
             <h1>Регистрация</h1>
             <form action="" class="autorisation_form">
-                <input type="text" class="input" placeholder="Введите ваше имя">
-                <input type="email" class="input" placeholder="Введите ваш email">
-                <input type="password" class="input" placeholder="Введите пароль">
-                <input type="password" class="input" placeholder="Введите пароль ещё раз">
-                <button class="button button_primary button_lg">Создать аккаунт</button>
+                <input type="text" class="input" id="name" placeholder="Введите ваше имя">
+                <input type="email" class="input" id="email" placeholder="Введите ваш email">
+                <input type="password" class="input" id="password" placeholder="Введите пароль">
+                <input type="password" class="input" id="password-confirm" placeholder="Введите пароль ещё раз">
+                <p id="auth-error"></p>
+                <button type="submit" class="button button_primary button_lg">Создать аккаунт</button>
                 <a href="login.html" class="autorisation_link">Уже есть аккаунт? Войти</a>
             </form>
-        </div>
+        </div>  
     </div>
     <footer class="footer">
         <div class="container footer_content">
@@ -45,5 +46,7 @@
             </nav>
         </div>
     </footer>
+    <script type="module" src="js/registration.js"></script>
+    <script type="module" src="js/header.js"></script>
 </body>
 </html>

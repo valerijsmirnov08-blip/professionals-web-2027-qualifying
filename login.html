@@ -13,7 +13,7 @@
 <body>
     <header class="header">
         <div class="container">
-            <a href="index.html"><img src="media/images/logo-light.svg" alt=""></a>
+            <a href="index.html"><img src="media/images/logo-light.svg"></a>
             <nav class="header_nav">
                 <a href="catalog.html">Каталог</a>
                 <a href="#about">О нас</a>
@@ -26,9 +26,10 @@
         <div class="autorisation_page">
             <h1>Вход</h1>
             <form action="" class="autorisation_form">
-                <input type="email" class="input" placeholder="Введите ваш email">
-                <input type="password" class="input" placeholder="Введите пароль">
-                <button class="button button_primary button_lg">Войти</button>
+                <input type="email" class="input" id="email" placeholder="Введите ваш email">
+                <input type="password" class="input" id="password" placeholder="Введите пароль">
+                <p id="auth-error"></p>
+                <button type="submit" class="button button_primary button_lg">Войти</button>
                 <a href="registration.html" class="autorisation_link">Нет аккаунта? Зарегистрироваться</a>
             </form>
         </div>
@@ -43,5 +44,7 @@
             </nav>
         </div>
     </footer>
+    <script type="module" src="js/login.js"></script>
+    <script type="module" src="js/header.js"></script>
 </body>
 </html>
